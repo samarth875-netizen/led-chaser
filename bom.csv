@@ -1,0 +1,10 @@
+Reference,Value,Package/Type,Qty
+U1,NE555,DIP-8,1
+U2,CD4017,DIP-16,1
+D1-D10,LED 5mm,LED_D5.0mm,10
+R1-R14,1k,Resistor_THT,14
+R15,10k,Resistor_THT,1
+RV1,100k pot,Potentiometer,1
+C1,10uF,Capacitor,1
+C2,0.01uF,Capacitor,1
+J1,Power connector,Connector,1
